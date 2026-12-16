@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="14pAvzMLqjjrGTPEOpIa54XyOfDcjz7-R">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>Copy of BRT Stops</name>
+	<visibility>0</visibility>
+	<gx:CascadingStyle kml:id="__managed_style_0941B4F80342F3AB5A28_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0941B4F80342F3AB5A28_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0941B4F80342F3AB5A28">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0302A92B3042F3AB5A29_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0302A92B3042F3AB5A29">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0302A92B3042F3AB5A29_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0302A92B3042F3AB5A29_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0302A92B3042F3AB5A29_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_062F5935A342F3AB5A2C_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_062F5935A342F3AB5A2C_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_062F5935A342F3AB5A2C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_062F5935A342F3AB5A2C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_062F5935A342F3AB5A2C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="0F5182D6794285EC60F1">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Bus Stops</name>
+		<styleUrl>#__managed_style_062F5935A342F3AB5A2C</styleUrl>
+		<Placemark id="0CE1A94DDC42E72363EC">
+			<name>Stop 1</name>
+			<LookAt>
+				<longitude>-85.31053564856788</longitude>
+				<latitude>35.0452986272908</latitude>
+				<altitude>212.3457986106728</altitude>
+				<heading>1.590976286616205</heading>
+				<tilt>23.46047934977419</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>497.9981181670884</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0302A92B3042F3AB5A29</styleUrl>
+			<Point>
+				<coordinates>-85.31048070691585,35.04500452969811,218.6208745770131</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0A445C206A42E72835D6">
+			<name>Stop 2</name>
+			<LookAt>
+				<longitude>-85.31350577330085</longitude>
+				<latitude>35.03841625696973</latitude>
+				<altitude>206.1666542018334</altitude>
+				<heading>23.10650474677916</heading>
+				<tilt>1.523613929361351</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>240.2727161021903</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0302A92B3042F3AB5A29</styleUrl>
+			<Point>
+				<coordinates>-85.31387140882693,35.03859440240688,206.0120588954623</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0BBB4A62D14285EE3F24">
+			<name>Stop 3</name>
+			<LookAt>
+				<longitude>-85.31063205603151</longitude>
+				<latitude>35.04567231237123</latitude>
+				<altitude>206.6377500576647</altitude>
+				<heading>61.88901846269506</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>150.3165823278323</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.31547346264432,35.04713973728413,206.750932071153</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0CD6C967A34285FAAC9B">
+			<name>Stop 4</name>
+			<LookAt>
+				<longitude>-85.31084348433825</longitude>
+				<latitude>35.03867353756274</latitude>
+				<altitude>205.6991482723644</altitude>
+				<heading>-10.19991948510632</heading>
+				<tilt>46.6507775558939</tilt>
+				<gx:fovy>36.17808783359672</gx:fovy>
+				<range>185.7907093639369</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.31994896276754,35.04071407387506,205.6649299477245</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="079A9A0034428600A660">
+			<name>Stop 5</name>
+			<LookAt>
+				<longitude>-85.31185693032104</longitude>
+				<latitude>35.03247646208703</latitude>
+				<altitude>204.7055676765867</altitude>
+				<heading>-163.293387792462</heading>
+				<tilt>25.72504196669163</tilt>
+				<gx:fovy>36.89652336641937</gx:fovy>
+				<range>80.50404800745127</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.31482812107583,35.03381903972652,204.4354295051865</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0EC7F81683428603A598">
+			<name>Stop 6</name>
+			<LookAt>
+				<longitude>-85.29955329864069</longitude>
+				<latitude>35.0247449744722</latitude>
+				<altitude>204.0606232869026</altitude>
+				<heading>-161.6770564660289</heading>
+				<tilt>1.278536505552081</tilt>
+				<gx:fovy>36.89652336641937</gx:fovy>
+				<range>154.6833115800109</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.31111000926803,35.03243608436786,204.1273678441109</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="024B699DDB428605C5BE">
+			<name>Stop 7</name>
+			<LookAt>
+				<longitude>-85.29731032621002</longitude>
+				<latitude>35.0234783698665</latitude>
+				<altitude>202.9925562597736</altitude>
+				<heading>-133.9110176836712</heading>
+				<tilt>28.68025521831282</tilt>
+				<gx:fovy>36.89652336641937</gx:fovy>
+				<range>350.7319628685946</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.29606729140377,35.02246370162053,202.7693110854867</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0815C5167842860BBF58">
+			<name>Stop 8</name>
+			<LookAt>
+				<longitude>-85.29409445007677</longitude>
+				<latitude>35.0102309984993</latitude>
+				<altitude>197.8481615387443</altitude>
+				<heading>-109.1273314078183</heading>
+				<tilt>40.84317647738434</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>148.3711589367704</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.29434884081974,35.01356477569276,200.8813891158289</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="06E8E5B2744286144447">
+			<name>Stop 9</name>
+			<LookAt>
+				<longitude>-85.29337827591318</longitude>
+				<latitude>35.00737673001668</latitude>
+				<altitude>197.3533901301462</altitude>
+				<heading>176.2490071296515</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>189.2251892146669</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.29323777206191,35.00677168424117,197.1860032956855</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="08B948B7BC428617D096">
+			<name>Stop 10</name>
+			<LookAt>
+				<longitude>-85.29299895594737</longitude>
+				<latitude>35.00527312533109</latitude>
+				<altitude>198.1307184599906</altitude>
+				<heading>258.9596312911636</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>287.3670021101134</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.29261014789689,35.00360244628298,198.1524635156497</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0FAFEFB73442861D48D1">
+			<name>Stop 11</name>
+			<LookAt>
+				<longitude>-85.29236994414454</longitude>
+				<latitude>35.00145204450162</latitude>
+				<altitude>199.1509720900507</altitude>
+				<heading>267.9746686861574</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35.00000272523584</gx:fovy>
+				<range>183.0651279784252</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.29211612203504,35.00109972180707,199.3500815207883</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0AA9A440E24286201354">
+			<name>Stop 12</name>
+			<LookAt>
+				<longitude>-85.29146451228867</longitude>
+				<latitude>34.99779858216012</latitude>
+				<altitude>200.1426814681473</altitude>
+				<heading>-87.87890601085331</heading>
+				<tilt>38.78733077458028</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>170.5789380065289</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.29140182831743,34.99749569578985,199.9881576298134</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0A69012D67428621EB68">
+			<name>Stop 13</name>
+			<LookAt>
+				<longitude>-85.2901107740838</longitude>
+				<latitude>34.99122775658162</latitude>
+				<altitude>199.5215619968812</altitude>
+				<heading>-73.12017493562456</heading>
+				<tilt>56.70205965654127</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>209.6789339200768</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.291151915032,34.99623116728937,199.4467284221301</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="017CBCBB4E42862882C9">
+			<name>Stop 14</name>
+			<LookAt>
+				<longitude>-85.28714176515977</longitude>
+				<latitude>34.98454809426248</latitude>
+				<altitude>206.4777318494403</altitude>
+				<heading>-129.2165751298539</heading>
+				<tilt>54.86419996585238</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>187.2772162876754</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.29077800368438,34.99438237698838,206.7104908072337</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0989170F9642862DF3AB">
+			<name>Stop 15</name>
+			<LookAt>
+				<longitude>-85.28495015082558</longitude>
+				<latitude>34.98315097253023</latitude>
+				<altitude>210.7986816294314</altitude>
+				<heading>349.0223020221252</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>212.1469542327032</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.29021519272941,34.99144529127292,210.9602461686003</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0A7748E4194286316EC0">
+			<name>Stop 16</name>
+			<LookAt>
+				<longitude>-85.28696772666918</longitude>
+				<latitude>34.98584954630692</latitude>
+				<altitude>206.447111303876</altitude>
+				<heading>30.97181610434099</heading>
+				<tilt>33.8630055539552</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>399.7270438000124</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.28959878926247,34.98924455548937,204.9243575119388</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="08AD5B42EF42863F0943">
+			<name>Stop 17</name>
+			<LookAt>
+				<longitude>-85.29106445473442</longitude>
+				<latitude>34.99561472792199</latitude>
+				<altitude>197.9252939114841</altitude>
+				<heading>117.864278983181</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>499.8753646496335</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.28841699399293,34.98743299518498,197.8157258960154</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0D0595BEE04286451FC8">
+			<name>Stop 18</name>
+			<LookAt>
+				<longitude>-85.29342370142375</longitude>
+				<latitude>35.01495175755073</latitude>
+				<altitude>200.557781645842</altitude>
+				<heading>99.79143495451349</heading>
+				<tilt>38.90353235046486</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>100.0714523413444</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.28770910044499,34.98631783986853,200.6923178094414</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="077ADD73B6428647B4C8">
+			<name>Stop 19</name>
+			<LookAt>
+				<longitude>-85.30834213656171</longitude>
+				<latitude>35.03144841038812</latitude>
+				<altitude>210.5489844582598</altitude>
+				<heading>-7.916212223823719</heading>
+				<tilt>63.27331368248144</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>71.76973772631754</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.28721062411293,34.9854648690541,203.6308735974729</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0DFEBAEF55428653D1E7">
+			<name>Stop 20</name>
+			<LookAt>
+				<longitude>-85.31021579732365</longitude>
+				<latitude>35.03246641167134</latitude>
+				<altitude>203.2433459511715</altitude>
+				<heading>-15.33066215419639</heading>
+				<tilt>53.21925330780572</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>172.1392887618277</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0941B4F80342F3AB5A28</styleUrl>
+			<Point>
+				<coordinates>-85.28690718997575,34.98259702331175,203.369832957776</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

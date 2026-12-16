@@ -1,0 +1,14 @@
+{
+"type": "FeatureCollection",
+"name": "Amenities-Essential",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Food City", "folders": "Grocery Stores", "description": "", "altitude": 206.16060435185889, "alt_mode": "absolute", "time_begin": "", "time_end": "", "time_when": "" }, "geometry": { "type": "Point", "coordinates": [ -85.311152475544006, 35.039059610670719, 206.160604351858893 ] } },
+{ "type": "Feature", "properties": { "name": "Publix", "folders": "Grocery Stores", "description": "", "altitude": 213.0467962546833, "alt_mode": "absolute", "time_begin": "", "time_end": "", "time_when": "" }, "geometry": { "type": "Point", "coordinates": [ -85.325577658708411, 35.01487211597739, 213.046796254683301 ] } },
+{ "type": "Feature", "properties": { "name": "Truist", "folders": "Banks", "description": "", "altitude": 207.71199759593819, "alt_mode": "absolute", "time_begin": "", "time_end": "", "time_when": "" }, "geometry": { "type": "Point", "coordinates": [ -85.287647815941341, 34.987885945640294, 207.711997595938186 ] } },
+{ "type": "Feature", "properties": { "name": "First Horizon Bank, E. 23rd Street", "folders": "Banks", "description": "", "altitude": 205.2335068975826, "alt_mode": "absolute", "time_begin": "", "time_end": "", "time_when": "" }, "geometry": { "type": "Point", "coordinates": [ -85.282998935674968, 35.019630948793349, 205.2335068975826 ] } },
+{ "type": "Feature", "properties": { "name": "Walgreens", "folders": "Pharmacies/Clinics", "description": "", "altitude": 211.7240072705402, "alt_mode": "absolute", "time_begin": "", "time_end": "", "time_when": "" }, "geometry": { "type": "Point", "coordinates": [ -85.326048959420149, 35.01357726466226, 211.724007270540199 ] } },
+{ "type": "Feature", "properties": { "name": "Publix Pharmacy", "folders": "Pharmacies/Clinics", "description": "", "altitude": 211.76730677637721, "alt_mode": "absolute", "time_begin": "", "time_end": "", "time_when": "" }, "geometry": { "type": "Point", "coordinates": [ -85.325199701049442, 35.014788481684008, 211.767306776377211 ] } },
+{ "type": "Feature", "properties": { "name": "Parkridge Medical Center", "folders": "Pharmacies/Clinics", "description": "", "altitude": 228.5617551530375, "alt_mode": "absolute", "time_begin": "", "time_end": "", "time_when": "" }, "geometry": { "type": "Point", "coordinates": [ -85.267535906041445, 35.034714377103548, 228.561755153037495 ] } }
+]
+}
